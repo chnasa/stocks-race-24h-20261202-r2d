@@ -1,5 +1,9 @@
 # Race a tokenized stock trading bot live for 24 hours — R2D "Maximin"
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/chnasa/stocks-race-24h-20261202-r2d/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/chnasa/stocks-race-24h-20261202-r2d/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 Entry R2D for make.fun bounty `stocks-race-24h-20261202-0400` ($100, free).
 Bot trading 3 tokenized stocks (NVDAx, TSLAx, QQQx) on Solana, 1-minute bars,
 $1000 capital, long-only. Chosen NOT for maximum dev score but for the best
